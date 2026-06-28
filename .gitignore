@@ -1,2 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Environment variables
 .env
-.venv
+.env.*
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# macOS
+.DS_Store
+
+# Test/coverage
+.coverage
+coverage.*
+htmlcov/
+.tox/
+.nox/
+.pytest_cache/
+.cache/
+
+# Logs
+*.log
+
+# Distribution/build
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Other
+*.sqlite3
+*.db
+
+# Local settings
+*.local
+
+# VS Code settings history
+.history/
+
+# System files
+Thumbs.db
+Desktop.ini
